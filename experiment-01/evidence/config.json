@@ -1,0 +1,75 @@
+{
+ "units": "SI: Pa absolute, K, kg/s, m, J/kg, W",
+ "reference": {
+  "Pc": 1000000,
+  "mdot": 3,
+  "z": 2,
+  "D": 0.0525,
+  "L": 15,
+  "eps": 4.5e-05,
+  "NPSHr": 2.5,
+  "caution": 0.5,
+  "g": 9.80665
+ },
+ "cases": {
+  "case1": {
+   "title": "Saturated condensate",
+   "vary": "Pc",
+   "values": [
+    200000,
+    500000,
+    1000000,
+    1500000,
+    2000000
+   ],
+   "fixed": {
+    "dTsub": 0,
+    "dPsub": 0
+   }
+  },
+  "case2": {
+   "title": "Subcooling",
+   "vary": "dTsub",
+   "values": [
+    0,
+    0.5,
+    1,
+    2,
+    5,
+    10
+   ],
+   "fixed": {
+    "dPsub": 0
+   }
+  },
+  "case3": {
+   "title": "Hydraulic penalty",
+   "vary": "dPsub",
+   "values": [
+    0,
+    5000,
+    10000,
+    20000,
+    30000,
+    40000,
+    50000,
+    60000,
+    80000
+   ],
+   "fixed": {
+    "dTsub": 2
+   },
+   "baselines": {
+    "B0": {
+     "dTsub": 0,
+     "dPsub": 0
+    },
+    "B1": {
+     "dTsub": 0,
+     "dPsub": "same"
+    }
+   }
+  }
+ },
+ "sat_rel_tol": 1e-09
+}

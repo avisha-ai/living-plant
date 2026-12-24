@@ -1,0 +1,41 @@
+{
+ "run_id": "20261208T123617Z-d5d14e9-b3371ef5",
+ "state": "COMPLETED",
+ "numerical_comparison": "PASSED",
+ "provenance": "CONFIRMED",
+ "tolerance_approval": "PENDING",
+ "overall_acceptance": "NOT_FINAL_TOLERANCE_APPROVAL_PENDING",
+ "headline": "Numerical comparison passed; tolerance approval pending.",
+ "provenance_note": "Files, run identity and Git commit d5d14e9fa1d128fab4f4f74b52a319081780d3bf confirmed from the actual inputs.",
+ "tolerance_note": "336 checks use tolerances proposed in amendment A1 (research/protocol-amendment-A1-proposed.md, sha256 69ad446262860d788cb7c76f4dcc840f3c35dd88a29da5d175c6a069ccc124f7), proposed 2026-12-08, not approved.",
+ "counts": {
+  "total": 1846,
+  "failed": 0,
+  "provenance": 19,
+  "structure": 8,
+  "numerical": 1819,
+  "on_signed_protocol": 1510,
+  "on_provisional_A1": 336
+ },
+ "compared_utc": "2026-12-08T12:36:23+00:00",
+ "comparator_sha256": "58a7a7742e96b53508b61dfdf99afd6ed5952ab5a3438f2d8e7aabb3c9884642",
+ "approvals_sha256": "02ea11eb55a9948a6049947aafb959abee7047a93f044a1aa86cc76d2f78f55d",
+ "amendment_A1_sha256": "69ad446262860d788cb7c76f4dcc840f3c35dd88a29da5d175c6a069ccc124f7",
+ "engine": {
+  "application": "Living Plant",
+  "application_version": "2.6.1",
+  "engine_version": "2.6.1",
+  "engine_hash": "c2535f9f7886",
+  "code_commit": "d5d14e9fa1d128fab4f4f74b52a319081780d3bf",
+  "provenance_mode": "git",
+  "node": "v22.23.5"
+ },
+ "reference": {
+  "python": "3.13.18",
+  "iapws": "1.5.5",
+  "scipy": "1.18.1",
+  "numpy": "2.5.3",
+  "script_sha256": "615848905d30f3b88224ad27c779f14ab74456beec4b8fcc67b49a08b8a2bd62"
+ },
+ "wording": "Agreement with an independent implementation under the stated model assumptions. Software verification only: not physical validation, not verification of every possible input. The check count includes flags, structure and provenance checks; it is not a count of independent experiments."
+}

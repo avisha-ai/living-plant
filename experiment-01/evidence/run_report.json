@@ -1,0 +1,43 @@
+{
+  "paper": "20261208T123617Z-d5d14e9-b3371ef5",
+  "archive_current": "20261208T123739Z-d5d14e9-57a90f78",
+  "runs": {
+    "20261208T123617Z-d5d14e9-b3371ef5": {
+      "engine": "2.6.1",
+      "commit": "d5d14e9fa1d128fab4f4f74b52a319081780d3bf",
+      "engine_sha256": "a6b566eefc5ef4b00c5ab8e0f8d0ca615215552b14c9a0f3873ce5996f5ee8df",
+      "comparison": "PASSED",
+      "A1": "PENDING",
+      "checks": 1846,
+      "A1_checks": 336,
+      "protocol_heads": 57,
+      "source_sha256": {
+        "engine.json": "63a0b7a19b3e8daaeac801924b5682cd216dca41acd01e3f1d75fe9b8985076a",
+        "reference.json": "432c91b672f9980bbab9e401fd539f992c12085922920417582284c32f5b8eeb",
+        "comparison.json": "d3748288c8e91374eacde036a9a428b5a53d66befcc7e25ab2d9720824dc3c86",
+        "STATUS.json": "79ef3545911ca4ca9c2120a3f576b6c742a7b3683a228248f322468aa5ceee90"
+      }
+    },
+    "20261208T123739Z-d5d14e9-57a90f78": {
+      "engine": "2.6.1",
+      "commit": "d5d14e9fa1d128fab4f4f74b52a319081780d3bf",
+      "engine_sha256": "a6b566eefc5ef4b00c5ab8e0f8d0ca615215552b14c9a0f3873ce5996f5ee8df",
+      "comparison": "PASSED",
+      "A1": "PENDING",
+      "checks": 1846,
+      "A1_checks": 336,
+      "protocol_heads": 57,
+      "source_sha256": {
+        "engine.json": "e33bd5609b0a0a05ef811d84440d5481a4569c614419ee90a7e4e49bb50d0185",
+        "reference.json": "26030ed5506727da979bef2080cc01602be6d1cbcaec83831ef12551fcceaa57",
+        "comparison.json": "24df2ec585465a2d9c2f942a61402db7d3a9dc130a69f74cda2c10cba4599fee",
+        "STATUS.json": "daa94917a07a07347cc116132ea6139b305174c6815a5aea0b3d1d30d66c5970"
+      }
+    }
+  },
+  "identical_engine_and_reference_points_and_curves": true,
+  "comparison_row_differences": [
+    "run identity: engine output belongs to this run",
+    "run identity: reference output belongs to this run"
+  ]
+}
