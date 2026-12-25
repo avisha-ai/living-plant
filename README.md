@@ -4,7 +4,7 @@
 
 Living Plant is an interactive chemical engineering workspace for process visualisation, traceable engineering calculations, education and preliminary process exploration. Every number on the page is calculated by a deterministic engine, and every result can be traced back, step by step, to its inputs.
 
-Website: `livingplant.avisha.ai` (not live yet).
+Website: https://livingplant.vercel.app
 
 > Educational and preliminary. The calculations are software-verified against published values and an independent implementation. They are not validated against plant measurements and are not for design.
 
