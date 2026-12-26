@@ -99,7 +99,7 @@ const bad = rows.filter(r => !r.ok).length
 if (process.argv.includes('--md')) {
   console.log('| Where in the paper | Quantity | Paper prints | Computed by the engine | Match |\n|---|---|---|---|---|')
   for (const r of rows) console.log(`| ${r.where} | ${r.what} | ${r.paper} | ${fmt(r.computed)} | ${r.ok ? 'yes' : 'NO'} |`)
-  console.log(`\n${rows.length - bad} of ${rows.length} quoted values match. Engine ${AvishaCalc.VERSION || ''}`.trim())
+  console.log(`\n${rows.length - bad} of ${rows.length} quoted values match.`)
 } else {
   for (const r of rows) console.log((r.ok ? 'ok   ' : 'FAIL ') + r.where.padEnd(18) + r.what.padEnd(46) + String(r.paper).padEnd(16) + fmt(r.computed))
   console.log(`${rows.length - bad} of ${rows.length} quoted values match.`)

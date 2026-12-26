@@ -62,4 +62,5 @@ Every value the paper prints, recomputed from the archived engine (`evidence/eng
 | VI-E | NPSHa decrease, level 2.00 → 1.90 m | 0.10 m | 0.1 | yes |
 | VI-E | Subcooling duty at 1 K, level 2.00 m | 13.21 kW | 13.20944008 | yes |
 | VI-E | Subcooling duty at 1 K, level 1.90 m | 13.21 kW | 13.20944008 | yes |
-58 of 58 quoted values match. Engine
+
+58 of 58 quoted values match.
