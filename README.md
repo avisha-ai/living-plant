@@ -14,8 +14,9 @@ Website: https://livingplant.vercel.app
 |---|---|
 | `paper/` | "Reading a Process Flowsheet Backwards: Tracing Pump Suction Margin Upstream" by Mrinal Gala. `Living Plant ISEC.pdf` is the four-page conference manuscript; `Living Plant.pdf` is the 14-page reading edition of the same paper. |
 | `experiment-01/evidence/` | The calculation evidence behind the paper: the engine, the 30 recorded runs, the independent Python reference, the comparison between the two, and scripts to replay and audit them. |
+| `experiment-01/paper_numbers.cjs`, `PAPER-NUMBERS.md` | A script that recomputes every number quoted in the paper from the archived engine, and its output: each quoted value beside the computed one. |
 
-The application source will be added with the first public release (v1.0.0).
+The application runs at https://livingplant.vercel.app. Its source is not in this repository yet.
 
 ## Reproducing the paper's numbers
 
@@ -24,8 +25,9 @@ From `experiment-01/`:
     sha256sum -c SHA256SUMS
     node evidence/replay.cjs
     python3 evidence/audit.py
+    node paper_numbers.cjs
 
-Expected: 30 records, 26 distinct input sets, 19 complete and 11 stopped; 57 head comparisons within the protocol tolerance of 0.0001 m; 0 audit issues.
+Expected: 30 records, 26 distinct input sets, 19 complete and 11 stopped; 57 head comparisons within the protocol tolerance of 0.0001 m; 0 audit issues. The last command prints 58 quoted values, all matching; `PAPER-NUMBERS.md` holds that table. Two kinds of statement are not recomputed there: the run counts (printed by `audit.py`) and the comparison with NIST Table 2, which needs the NIST values.
 
 For a fresh run of the independent reference, install `evidence/requirements.txt` in a Python virtual environment and run `python3 evidence/reference.py`.
 
