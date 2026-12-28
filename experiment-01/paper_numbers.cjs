@@ -1,10 +1,12 @@
 // Recomputes every number quoted in the paper from the archived engine (evidence/engine.js).
 // Run from this folder:  node paper_numbers.cjs          (prints the table)
 //                        node paper_numbers.cjs --md     (prints it as Markdown, as saved in PAPER-NUMBERS.md)
+//                        node paper_numbers.cjs path/to/engine.js   (tests another build of the engine against the paper)
 // The "paper" column is what the paper prints. The "computed" column comes from the engine at run time.
 // A row passes when the computed value, rounded to the paper's number of decimals, equals the printed value.
 const fs = require('node:fs'), vm = require('node:vm')
-vm.runInThisContext(fs.readFileSync(__dirname + '/evidence/engine.js', 'utf8'))
+const ENGINE = process.argv.slice(2).find(a => !a.startsWith('--')) || __dirname + '/evidence/engine.js'
+vm.runInThisContext(fs.readFileSync(ENGINE, 'utf8'))
 const REF = require('./evidence/config.json').reference // Table I of the paper
 const solve = o => AvishaCalc.EX.solve({ ...REF, dTsub: 0, dPsub: 0, ...o })
 const step = (r, id) => { const t = r.trace.find(t => t.id === id); return t ? t.result.value : undefined }
