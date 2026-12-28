@@ -12,7 +12,7 @@ Website: https://livingplant.avisha.ai
 
 | Folder | Contents |
 |---|---|
-| `paper/` | "Reading a Process Flowsheet Backwards: Tracing Pump Suction Margin Upstream" by Mrinal Gala. `Living Plant ISEC.pdf` is the four-page conference manuscript; `Living Plant.pdf` is the 14-page reading edition of the same paper. |
+| `paper/` | "Reading a Process Flowsheet Backwards: Tracing Pump Suction Margin Upstream" by Mrinal Gala. `Living Plant ISEC.pdf` is the four-page conference manuscript; `Living Plant.pdf` is the 14-page reading edition of the same paper. Submitted to IEEE ISEC 2027 (Work in Progress track) on 28 December 2026. Under review; not yet peer reviewed. |
 | `experiment-01/evidence/` | The calculation evidence behind the paper: the engine, the 30 recorded runs, the independent Python reference, the comparison between the two, and scripts to replay and audit them. |
 | `experiment-01/paper_numbers.cjs`, `PAPER-NUMBERS.md` | A script that recomputes every number quoted in the paper from the archived engine, and its output: each quoted value beside the computed one. |
 
