@@ -4,7 +4,7 @@
 
 Living Plant is an interactive chemical engineering workspace for process visualisation, traceable engineering calculations, education and preliminary process exploration. Every number on the page is calculated by a deterministic engine, and every result can be traced back, step by step, to its inputs.
 
-Website: https://livingplant.vercel.app
+Website: https://livingplant.avisha.ai
 
 > Educational and preliminary. The calculations are software-verified against published values and an independent implementation. They are not validated against plant measurements and are not for design.
 
@@ -16,7 +16,7 @@ Website: https://livingplant.vercel.app
 | `experiment-01/evidence/` | The calculation evidence behind the paper: the engine, the 30 recorded runs, the independent Python reference, the comparison between the two, and scripts to replay and audit them. |
 | `experiment-01/paper_numbers.cjs`, `PAPER-NUMBERS.md` | A script that recomputes every number quoted in the paper from the archived engine, and its output: each quoted value beside the computed one. |
 
-The application runs at https://livingplant.vercel.app. Its source is not in this repository yet.
+The application runs at https://livingplant.avisha.ai. Its source is not in this repository yet.
 
 ## Reproducing the paper's numbers
 
